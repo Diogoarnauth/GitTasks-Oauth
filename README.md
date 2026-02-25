@@ -43,8 +43,10 @@ A aplicação **GitTasks** permite aos utilizadores autenticados criar tarefas n
 
 ---
 
-## Como Executar o Projeto
+## Fluxo de Autorização OAuth 2.0
 
-1. **Clonar o repositório**:
-   ```bash
-   git clone https://github.com/seu-usuario/GitTasks.git
+A autenticação na aplicação **GitTasks** segue o fluxo de **Authorization Code Grant** do OAuth 2.0. Após o utilizador realizar o login através do Google (usando **OpenID Connect**), a aplicação solicita permissões para acessar milestones do GitHub e tarefas do Google Tasks. O fluxo de autorização é ilustrado abaixo:
+
+<img width="1051" height="691" alt="image" src="https://github.com/user-attachments/assets/6ae0636f-dffe-4fed-a21b-61b18077df8d" />
+
+Este processo garante que o utilizador autoriza a aplicação a acessar os seus dados sem compartilhar as suas credenciais diretamente com a aplicação.
