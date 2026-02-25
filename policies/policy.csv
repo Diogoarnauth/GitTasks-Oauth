@@ -1,0 +1,9 @@
+# Role permissions
+p, free, milestones, read
+p, regular, milestones, read
+p, regular, tasks, create
+p, premium, milestones, read
+p, premium, tasks, create
+
+# User-role assignments (we will assign dynamically)
+# g, userEmail, role
